@@ -61,19 +61,21 @@ public class Day1 {
         // int totalCapacity = 0;
 
         // while (totalCapacity < c) {
-        //     hrs++;
+        // hrs++;
 
-        //     if (hrs % 2 == 0)
-        //         totalCapacity += b;
-        //     else
-        //         totalCapacity += a;
+        // if (hrs % 2 == 0)
+        // totalCapacity += b;
+        // else
+        // totalCapacity += a;
         // }
 
         // System.out.println(hrs);
 
         // // =========== Water Tank Simulation =========== //
         // =========== print X pattern =========== //
+
         
+
         // =========== print X pattern =========== //
 
     }
