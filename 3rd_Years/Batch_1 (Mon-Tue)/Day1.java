@@ -1,8 +1,9 @@
-import java.util.HashSet;
 import java.util.Scanner;
 
 public class Day1 {
+
     public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
         // // =========== Electricity Bill Calculator =========== //
         // System.out.print("Enter the number of units consumed: ");
@@ -77,24 +78,6 @@ public class Day1 {
         // =========== print X pattern =========== //
         // =========== Happy Number =========== //
 
-        int n = 191;
-
-        HashSet<Integer> set = new HashSet<>();
-        
-        while(n != 1 && !set.contains(n)){
-            set.add(n);
-            int total = 0;
-            
-            while(n > 0) {
-                int digit = n % 10;
-                total += digit * digit;
-                n /= 10;
-            }
-            n = total;
-        }
-        System.out.println(n == 1);
-
-        
         // =========== Happy Number =========== //
 
     }
